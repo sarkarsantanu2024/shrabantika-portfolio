@@ -150,7 +150,11 @@
 
   /* ── Header, drawer, active link ── */
   const header = $("#header");
-  const onScroll = () => header.classList.toggle("solid", window.scrollY > 40);
+  const toTop = $("#to-top");
+  const onScroll = () => {
+    header.classList.toggle("solid", window.scrollY > 40);
+    toTop.classList.toggle("show", window.scrollY > window.innerHeight * 0.6);
+  };
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 

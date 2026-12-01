@@ -66,6 +66,8 @@ body { background: #fbf6f0; color: #2a1b2e; overflow-x: hidden; }
 .work-card img { transition: transform .9s cubic-bezier(.2,.8,.2,1), object-position 6s ease-in-out; }
 .work-card:hover img { transform: scale(1.05); }
 .work-card:hover img.tall { object-position: bottom; }
+.to-top { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(1rem); transition: opacity .3s ease, transform .3s ease, visibility .3s, background-color .2s; }
+.to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
 .lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(42,27,46,.92); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; padding: 1rem; }
 .lightbox.hidden { display: none; }
 .lightbox-body { max-width: min(1100px, 96vw); max-height: 92vh; overflow: auto; border-radius: 1rem; background: #fff; box-shadow: 0 40px 100px -30px rgba(0,0,0,.7); }
